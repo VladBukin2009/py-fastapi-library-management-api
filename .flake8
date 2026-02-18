@@ -1,0 +1,6 @@
+[flake8]
+exclude = .venv,venv,.git,__pycache__,library.db
+max-line-length = 88
+ignore = E203, W503
+# Ignore some plugin-specific strict rules for now (annotations, quote style, naming)
+extend-ignore = Q000,ANN001,ANN002,ANN003,ANN201,ANN202,ANN204,VNE001,VNE003
