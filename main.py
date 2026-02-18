@@ -2,8 +2,8 @@ from typing import List, Optional
 from fastapi import FastAPI, Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from . import models, schemas, crud
-from .database import SessionLocal, engine, Base
+import models, schemas, crud
+from database import SessionLocal, engine, Base
 
 
 # Create database tables

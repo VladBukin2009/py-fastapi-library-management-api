@@ -1,6 +1,6 @@
 from typing import List, Optional
 from sqlalchemy.orm import Session
-from . import models, schemas
+import models, schemas
 
 
 def create_author(db: Session, author: schemas.AuthorCreate) -> models.Author:
